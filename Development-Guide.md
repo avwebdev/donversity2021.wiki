@@ -14,4 +14,8 @@ All shared components used across multiple pages should go in the shared compone
 
 ## Pages
 
-Each page component has a jsx and module.css file as well, but it also has a non-module css file (format: randomComponent__Specific__.css) for any page-specific css. Each page has a components folder for components that belong only to that page.
+Each page component has a jsx and module.css file as well, but it also has a non-module css file (format: __randomComponentSpecific.css__) for any page-specific css. Each page has a components folder for components that belong only to that page.
+
+## JS Syntax Preferences.
+
+Please use __let__ and __const__, not var. For non-anonymous functions, please use es5 functions. For anonymous functions, es6 syntax is preffered because its shorter.
