@@ -14,4 +14,4 @@ All shared components used across multiple pages should go in the shared compone
 
 ## Pages
 
-Each page component.
+Each page component has a jsx and css file as well, but it also has a non-module css file for any page-specific css. Each page has a components folder for components that belong only to that page.
