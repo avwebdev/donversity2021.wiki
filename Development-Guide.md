@@ -11,3 +11,7 @@ Each component has its own folder, which contains one css and jsx file. The css 
 ## Shared Components
 
 All shared components used across multiple pages should go in the shared components folder.
+
+## Pages
+
+Each page component.
